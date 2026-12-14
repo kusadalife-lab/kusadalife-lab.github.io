@@ -70,9 +70,9 @@ nav.main a.cta{background:var(--teal-dark);color:#fff;margin-left:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent}
 .btn-primary{background:#fff;color:#0a3d4a}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
-.hero-photo{min-height:320px}
+.hero-photo{height:560px}
 .hero-photo img{width:100%;height:100%;object-fit:cover}
-@media (max-width:820px){ .hero-in{grid-template-columns:1fr} .hero-photo{min-height:240px;max-height:300px} .hero-text{padding:40px 20px 36px} }
+@media (max-width:820px){ .hero-in{grid-template-columns:1fr} .hero-photo{height:260px} .hero-text{padding:40px 20px 36px} }
 /* facts */
 .facts{border-bottom:1px solid var(--line);background:var(--bg)}
 .facts-in{display:grid;grid-template-columns:repeat(4,1fr);}
@@ -99,7 +99,7 @@ section.alt{background:var(--bg2)}
 .product-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
 @media (max-width:820px){ .product-grid{grid-template-columns:1fr} }
 .product-main{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.product-main img{aspect-ratio:2/1;object-fit:cover;width:100%}
+.product-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .product-body{padding:26px}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;background:var(--teal-light);color:var(--teal);padding:5px 10px;border-radius:999px;margin-bottom:12px}
 .product-body h3{margin:0 0 10px;font-size:20px;line-height:1.5}
@@ -133,7 +133,8 @@ section.alt{background:var(--bg2)}
 @media (prefers-color-scheme: dark){ .now-text{background:#0a2e38} }
 .now-text h3{margin:0 0 10px;font-size:18px}
 .now-text p{margin:0;color:#d7e8ea;font-size:14.5px}
-.now-photo{border-radius:16px;overflow:hidden;min-height:220px}
+.now-photo{border-radius:16px;overflow:hidden;aspect-ratio:16/9}
+.now-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .now-photo img{width:100%;height:100%;object-fit:cover}
 /* company table */
 .company-wrap{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
@@ -145,7 +146,7 @@ table.profile th{width:32%;background:var(--bg2);font-weight:700;white-space:now
 table.profile td{color:var(--muted)}
 table.profile td strong{color:var(--ink)}
 .map-card{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
-.map-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.map-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .map-card .pad{padding:18px 20px}
 .map-card h3{margin:0 0 6px;font-size:16px}
 .map-card p{margin:0;color:var(--muted);font-size:14px}
@@ -159,6 +160,85 @@ table.profile td strong{color:var(--ink)}
 .mail-addr{font-size:17px;font-weight:700;word-break:break-all}
 .copy-btn{background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:10px;min-height:44px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:14px}
 .copy-btn:active{transform:scale(.98)}
+.brand-logo{height:42px;width:auto;flex:none}
+.lang-dd{position:relative;flex:none}
+.lang-dd-btn{display:inline-flex;align-items:center;gap:7px;background:var(--bg2);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:13px;font-weight:700;padding:8px 13px;min-height:40px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang-dd-btn .globe{font-size:15px;line-height:1}
+.lang-dd-btn .caret{font-size:10px;color:var(--muted)}
+.lang-dd-menu{position:absolute;right:0;top:calc(100% + 8px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;display:none;min-width:150px;z-index:60}
+.lang-dd.open .lang-dd-menu{display:block}
+.lang-dd-menu button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;border:none;background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:500;padding:10px 12px;min-height:44px;border-radius:8px;cursor:pointer;text-align:left;white-space:nowrap}
+.lang-dd-menu button:hover{background:var(--bg2)}
+.lang-dd-menu button.active{color:var(--teal);font-weight:700}
+nav.main a{white-space:nowrap}
+.brand-name strong,.brand-name span{white-space:nowrap}
+.hero-actions .btn{white-space:nowrap}
+html[lang="en"] .hero h1{font-size:clamp(30px,3.4vw,47px);line-height:1.2}
+html[lang="en"] .hero-actions{gap:8px}
+html[lang="en"] .hero-actions .btn{padding:13px 18px;font-size:14.5px}
+html[lang="en"] .strip .v{font-size:14.5px}
+:root{--brand-blue:#2e7cc4}
+.lineup{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.lineup-title{font-size:20px;margin:0 0 8px}
+.lineup-note{color:var(--muted);font-size:14.5px;margin:0 0 20px}
+.lineup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 28px}
+.lineup-group h4{color:var(--brand-blue);font-size:15px;margin:0 0 8px;border-left:4px solid var(--brand-blue);padding-left:10px}
+.lineup-group ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.9}
+@media (max-width:820px){ .lineup-grid{grid-template-columns:1fr} }
+.light-band{background:#eef4f9;color:#17323f}
+.light-band h2{color:#17323f}
+.light-band .sec-label{color:#2e7cc4}
+.light-band .sec-head p{color:#4a6575}
+.history-list{list-style:none;margin:0;padding:0}
+.history-list li{display:flex;gap:20px;padding:14px 0;border-bottom:1px solid #d5e2ec}
+.history-list li:last-child{border-bottom:none}
+.history-list .hy{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:#2e7cc4;min-width:76px}
+.history-list p{margin:0;font-size:15.5px;line-height:1.7;padding-top:4px}
+.global-bar{display:block;background:#1f5fa6;color:#fff;text-align:center;font-size:13px;font-weight:700;letter-spacing:.04em;padding:10px 16px;text-decoration:none}
+.global-bar:hover{background:#17497e}
+.global-banner{background:linear-gradient(120deg,#123f63,#2e7cc4);color:#fff;padding:44px 0}
+.global-banner .wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.global-banner h2{font-family:"Noto Serif JP",serif;font-size:clamp(22px,3vw,30px);margin:0 0 8px;color:#fff}
+.global-banner p{margin:0;color:#dcebf7;font-size:15px}
+.global-banner .btn{background:#fff;color:#17507e;flex:none}
+.global-fab{position:fixed;right:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;background:#1f5fa6;color:#fff;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(10,40,70,.35);text-decoration:none}
+.global-fab:hover{background:#17497e}
+@media (max-width:560px){ .global-fab{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));font-size:13px;padding:11px 16px} }
+/* --- mobile pass --- */
+@media (max-width:820px){
+  section{padding:52px 0}
+  .header-in{gap:10px}
+  .brand{margin-right:auto}
+  .lang-dd{order:2}
+  .menu-btn{order:3}
+  .lineup{padding:22px}
+}
+@media (max-width:560px){
+  .brand-name strong{font-size:15px}
+  .brand-name span{display:none}
+  .brand-logo{width:36px;height:36px}
+  .lang-dd-btn{padding:7px 10px;font-size:12.5px;min-height:38px}
+  .spec li{flex-direction:column;gap:2px}
+  .spec li b{flex:none}
+  table.profile th,table.profile td{padding:12px 14px}
+  .history-list li{gap:14px}
+  .history-list .hy{min-width:56px;font-size:19px}
+  .hero-actions .btn{flex:1 1 auto}
+  .faq{padding:18px}
+}
+.faq-list{display:grid;gap:14px}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.faq h3{margin:0 0 6px;font-size:16px;line-height:1.55}
+.faq p{margin:0;color:var(--muted);font-size:14.5px}
+.net-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:820px){ .net-grid{grid-template-columns:1fr} }
+.net-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.net-card .region{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--teal);margin:0 0 8px}
+.net-card h3{margin:0 0 8px;font-size:16.5px;line-height:1.55}
+.net-card p{margin:0;color:var(--muted);font-size:14px}
+.quality-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.quality-box p{color:var(--muted);font-size:15px;margin:0 0 14px}
+.quality-box p:last-of-type{margin-bottom:20px}
 footer{border-top:1px solid var(--line);background:var(--bg2);padding:34px 0 44px}
 .footer-in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-start}
 footer p{margin:0;color:var(--muted);font-size:13px}
@@ -171,17 +251,27 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
 <header>
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="クサダライフ株式会社 トップへ">
-      <span class="brand-mark">KL</span>
+      <img class="brand-logo" src="assets/logo-ksd.png" alt="KUSADA ロゴ" />
       <span class="brand-name"><strong>クサダライフ株式会社</strong><span>Kusada Life Co., Ltd.</span></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">☰</button>
     <nav class="main" id="mainNav" aria-label="主要メニュー">
       <a href="#business">事業内容</a>
       <a href="#products">製品・技術</a>
-      <a href="#expansion">事業展開</a>
+      <a href="#support">技術サポート</a>
+      <a href="#quality">品質保証</a>
+      <a href="#network">ネットワーク</a>
       <a href="#company">会社概要</a>
       <a class="cta" href="#contact">お問い合わせ</a>
     </nav>
+    <div class="lang-dd" id="langDd">
+      <button type="button" class="lang-dd-btn" id="langBtn" aria-haspopup="true" aria-expanded="false"><span class="globe">🌐</span><span id="langCurrent">日本語</span><span class="caret">▾</span></button>
+      <div class="lang-dd-menu" id="langMenu" role="menu">
+        <button type="button" data-lang="ja" class="active">日本語</button>
+        <button type="button" data-lang="zh">中文（简体）</button>
+        <button type="button" data-lang="en">English</button>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -196,6 +286,7 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
         <div class="hero-actions">
           <a class="btn btn-primary" href="#products">製品・技術を見る</a>
           <a class="btn btn-ghost" href="#company">会社概要</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@KUSADA-Mycoplasma" target="_blank" rel="noopener"><span aria-hidden="true">▶ </span>YouTubeチャンネルを見る</a>
         </div>
       </div>
       <div class="hero-photo">
@@ -266,6 +357,7 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
               <li><b>対応する検査法</b><span>薬局方のマイコプラズマ検査 第1法（直接培養法）</span></li>
               <li><b>想定される用途</b><span>医薬品の品質管理・微生物検査</span></li>
               <li><b>現在の段階</b><span>改良・開発を推進中</span></li>
+              <li><b>製品例</b><span>M-Frey-Y（100ml）／ M-Frey-X（評価・デモ用）</span></li>
             </ul>
             <div class="status-box">
               <strong>現在の取り組み：</strong>研究開発・製造は中国・上海で行い、北米の一部顧客へ試用サンプルを提供しています。評価とフィードバックを収集し、製品の改良に反映しながら、正式販売に向けて準備を進めています。
@@ -289,6 +381,82 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
             <p>体外診断用医薬品・検査試薬を含む、微生物検査に関連する製品の研究開発、製造、販売を事業の柱の一つとして位置づけています。</p>
           </article>
         </div>
+      </div>
+      <div class="lineup">
+        <h3 class="lineup-title">KUSADA 製品ラインナップ</h3>
+        <p class="lineup-note">KUSADAブランドの主な製品群です。各製品の詳細・仕様はグローバルサイトでご案内しています。</p>
+        <div class="lineup-grid">
+          <div class="lineup-group">
+            <h4>液体培地（ブロス）</h4>
+            <ul><li>Friis broth</li><li>Frey broth</li><li>Hayflick broth</li></ul>
+          </div>
+          <div class="lineup-group">
+            <h4>寒天培地（アガー）</h4>
+            <ul><li>Friis Agar</li><li>Frey Agar</li><li>Hayflick Agar</li></ul>
+          </div>
+          <div class="lineup-group">
+            <h4>培地成分・関連試薬</h4>
+            <ul><li>CMRL 1066 (10X)</li></ul>
+          </div>
+          <div class="lineup-group">
+            <h4>定量マイコプラズマ標準品</h4>
+            <ul><li>Mycoplasma arginini</li><li>Mycoplasma orale</li><li>Mycoplasma pneumoniae</li><li>Mycoplasma fermentans</li><li>Mycoplasma hyorhinis</li><li>Mycoplasma salivarium</li><li>Mycoplasma gallisepticum</li><li>Acholeplasma laidlawii</li></ul>
+          </div>
+        </div>
+        <a class="map-link" href="https://www.kusada-life.jp/Mycoplasma_test" target="_blank" rel="noopener">製品の詳細はグローバルサイトへ →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SUPPORT -->
+  <section id="support">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">SUPPORT — 技術サポート</p>
+        <h2>マイコプラズマ検査の実務を、<br>技術面から支援します</h2>
+        <p>KUSADAグループの技術サポートで蓄積した知見から、検査現場でよくある疑問への考え方を紹介します。詳細なFAQと技術動画は、KUSADAグローバルサイトでも公開しています。</p>
+      </div>
+      <div class="faq-list">
+        <article class="faq">
+          <h3>再現性について</h3>
+          <p>施設間・作業者間で結果がぶれる主因は、人的な操作のばらつきです。詳細でありながら複雑すぎないSOPの整備、陰性対照の常時設定、12時間ごとの確認といった標準化が、再現性の向上につながります。</p>
+        </article>
+        <article class="faq">
+          <h3>検出できる菌種の範囲</h3>
+          <p>すべてのマイコプラズマ種を検出できる単一の方法はありません。まず汚染が疑われる菌種を特定し、培養法で十分かどうかを判断することが重要です。培地の組成は継続的に改良・更新を続けています。</p>
+        </article>
+        <article class="faq">
+          <h3>結果の判定</h3>
+          <p>陽性の判定は寒天培地上のコロニーを基準とし、液体培地の色調変化は補助的な指標にとどまります。少なくとも1日1回は観察し、一過性の生育を見逃さないよう速やかにプレートへ継代します。</p>
+        </article>
+        <article class="faq">
+          <h3>サンプルの取り扱い・前処理</h3>
+          <p>保存状態が結果を左右します。サンプルは低温で保管し、3日以内に検査してください。抗生物質や阻害物質の影響が疑われる場合は、ろ過によりマイコプラズマを回収し、再培養する方法が有効です。</p>
+        </article>
+        <article class="faq">
+          <h3>薬局方・規制への対応</h3>
+          <p>主要な参照規格は、USP &lt;63&gt;（Mycoplasma Tests）、EP 2.6.7、日本薬局方のマイコプラズマ試験、ICH Q5D、FDAのバイオロジクス向け要求事項です。薬局方ごとにバリデーションに必要な菌種や基準に若干の差があるため、実務では培地とSOPの最適化が欠かせません。</p>
+        </article>
+        <article class="faq">
+          <h3>COA・SDSの入手方法</h3>
+          <p>製品のCOA（分析証明書）とSDS（安全データシート）は、製品コードとロット番号により、KUSADAグローバルサイトの品質文書ページからダウンロードできます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">QUALITY — 品質保証</p>
+        <h2>品質は偶然ではなく、<br>体系的な管理の結果です</h2>
+      </div>
+      <div class="quality-box">
+        <p>細菌培養培地の製造において、私たちは「品質は偶然ではなく、体系的な管理の結果である」と考え、国際品質マネジメント規格 <strong>ISO 9001:2015</strong> の原則に沿った製造体制を構築しています。医薬品・バイオ関連分野向けの製品群については、製品規格への適合にとどまらず、工程ごとのリスクベースの考え方、PDCAサイクルの徹底、トレーサビリティの確保を通じて、科学的で体系的な品質保証に取り組んでいます。</p>
+        <p>品質保証部門は、生産ロットごとに製造記録を全件レビューし、原材料受入時のCoA確認から最終製品の出荷判定まで、ISO 9001が求める品質マネジメントの原則を全工程に徹底しています。私たちが提供する培地は、単なる製品ではなく、国際規格に裏打ちされた管理体制から生まれる「信頼の結晶」として、世界中の製薬企業・検査機関・研究施設に安心してお使いいただける品質を保証します。</p>
+        <a class="btn" style="background:var(--teal-dark);color:#fff" href="https://www.kusada-life.jp/quality_Mycoplasma_test" target="_blank" rel="noopener">品質関連ファイル（ISO・COA）のダウンロード</a>
       </div>
     </div>
   </section>
@@ -330,6 +498,63 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
         <div class="now-photo">
           <img src="assets/osaka.jpg" alt="大阪・梅田の街並みと梅田スカイビル" />
         </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- HISTORY -->
+  <section id="history" class="light-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">HISTORY — ブランドの歩み</p>
+        <h2>2004年から続く、微生物培養の取り組み</h2>
+        <p>KUSADAブランドの沿革です。研究開発の歩みは、中国・上海の研究開発拠点とグループ各社が担ってきました。</p>
+      </div>
+      <ol class="history-list">
+        <li><span class="hy">2004</span><p>千葉県に研究所を設立し、研究活動を開始</p></li>
+        <li><span class="hy">2009</span><p>日本薬局方・米国薬局方（JP／USP）に対応する寒天培地を開発</p></li>
+        <li><span class="hy">2011</span><p>工場を開設し、寒天培地の製造を開始。社名をKusada Lifeに変更</p></li>
+        <li><span class="hy">2018</span><p>上海潔暁生物科技（Shanghai JieXiao）と中国での試験販売契約を締結</p></li>
+        <li><span class="hy">2022</span><p>Rocheとマイコプラズマ否定試験のオンライン会議を共催し、第1法（直接培養法）を担当</p></li>
+        <li><span class="hy">2025</span><p>米国Biofargo Inc.と提携し、北米での事業展開を開始</p></li>
+        <li><span class="hy">2026</span><p>日本法人クサダライフ株式会社を大阪市に設立</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NETWORK -->
+  <section id="network" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">NETWORK — 販売・技術ネットワーク</p>
+        <h2>日本・中国・米国を結ぶ<br>販売・技術支援体制</h2>
+        <p>KUSADAグループは、日本（大阪）を事業運営の拠点とし、中国・上海の研究開発・製造拠点、米国の技術サポート代理店と連携しています。</p>
+      </div>
+      <div class="net-grid">
+        <article class="net-card">
+          <p class="region">JAPAN — 日本</p>
+          <h3>クサダライフ株式会社</h3>
+          <p>本店・事業運営拠点<br>〒530-0012 大阪府大阪市北区芝田二丁目8-11 共栄ビル3階<br>メール：kusadalife@gmail.com</p>
+        </article>
+        <article class="net-card">
+          <p class="region">CHINA — 中国</p>
+          <h3>Shanghai JieXiao Biological Technology Co., Ltd.</h3>
+          <p>研究開発・製造／中国販売窓口<br>中華人民共和国上海市楊浦区政立路580弄44号203室<br>電話：+86-21-35350558</p>
+        </article>
+        <article class="net-card">
+          <p class="region">USA — 米国</p>
+          <h3>US Local Agent — Technical Support</h3>
+          <p>北米地域の技術サポート代理店<br>電話：(804)-529-2296</p>
+        </article>
+      </div>
+      <div class="status-box" style="margin-top:24px">
+        <strong>動画・セミナー：</strong>KUSADAマイコプラズマ検出培地のオンライン製品発表会（26分44秒・日本語）や、培養法の実践シリーズ動画（接種・観察・保存・阻害因子の除去など）を、KUSADAグローバルサイトで公開しています。
+        <div style="margin-top:12px"><a href="https://www.kusada-life.jp/video_for_Mycoplasma_test" target="_blank" rel="noopener">動画・ウェビナーを見る →</a></div>
+      </div>
+      <div class="status-box" style="margin-top:16px">
+        <strong>代理店募集：</strong>日本国内での販売パートナー（代理店）を募集しています。関心のある事業者様は、お問い合わせよりご連絡ください。
       </div>
     </div>
   </section>
@@ -392,13 +617,30 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
   </section>
 </main>
 
+
+  <!-- GLOBAL SITE BANNER -->
+  <section class="global-banner">
+    <div class="wrap">
+      <div>
+        <h2>KUSADA グローバルサイト</h2>
+        <p>製品の詳細仕様、技術FAQ、製品動画、COA（分析証明書）のダウンロードは、KUSADAグローバルサイトでご案内しています。</p>
+      </div>
+      <a class="btn" href="https://www.kusada-life.jp/" target="_blank" rel="noopener">KUSADAグローバルサイトへ</a>
+    </div>
+  </section>
+
 <footer>
   <div class="wrap footer-in">
     <div>
       <p class="fbrand">クサダライフ株式会社 — Kusada Life Co., Ltd.</p>
       <p>〒530-0012 大阪府大阪市北区芝田二丁目8-11 共栄ビル3階<br>微生物培養および検査関連製品の研究開発・製造・販売</p>
     </div>
-    <p>© 2026 クサダライフ株式会社</p>
+    <div>
+      <p>関連サイト：<a href="https://www.kusada-life.jp/" target="_blank" rel="noopener">KUSADA グローバルサイト</a></p>
+      <p>YouTube：<a href="https://www.youtube.com/@KUSADA-Mycoplasma" target="_blank" rel="noopener">KUSADA-Mycoplasma チャンネル</a></p>
+      <p>SNS：<a href="https://www.instagram.com/kusada_life/" target="_blank" rel="noopener">Instagram（@kusada_life）</a>／<a href="https://x.com/kusada_life" target="_blank" rel="noopener">X（@kusada_life）</a></p>
+      <p>© 2026 クサダライフ株式会社</p>
+    </div>
   </div>
 </footer>
 
@@ -432,5 +674,67 @@ footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px
   }
 })();
 </script>
+
+<script>
+(function(){
+  var I18N = {"クサダライフ株式会社 | Kusada Life Co., Ltd.": {"zh": "クサダライフ株式会社 | Kusada Life", "en": "Kusada Life Co., Ltd. — Official Site"}, "クサダライフ株式会社": {"zh": "クサダライフ株式会社", "en": "Kusada Life Co., Ltd."}, "事業内容": {"zh": "业务内容", "en": "Business"}, "製品・技術": {"zh": "产品与技术", "en": "Products"}, "技術サポート": {"zh": "技术支持", "en": "Support"}, "品質保証": {"zh": "品质保证", "en": "Quality"}, "ネットワーク": {"zh": "销售・技术网络", "en": "Network"}, "会社概要": {"zh": "公司概要", "en": "Company"}, "お問い合わせ": {"zh": "联系我们", "en": "Contact"}, "大阪 ・ 微生物培養と検査": {"zh": "大阪 ・ 微生物培养与检测", "en": "Osaka — Microbial Culture & Testing"}, "見えない微生物を、": {"zh": "让看不见的微生物，", "en": "Microbes you cannot see,"}, "確かに育て、": {"zh": "可靠地培养，", "en": "grown with certainty,"}, "確かに捉える。": {"zh": "准确地捕捉。", "en": "detected with certainty."}, "クサダライフ株式会社は、微生物培養および検査関連製品の研究開発・製造・販売を行う企業です。中心は医薬品の品質管理・微生物検査の分野。中でも、薬局方におけるマイコプラズマ検査の直接培養法に対応する培地の改良・開発に取り組んでいます。": {"zh": "クサダライフ株式会社是一家从事微生物培养及检测相关产品研发、生产与销售的企业，核心领域为药品质量管理与微生物检测。其中，我们重点推进适用于药典支原体检查法中直接培养法的培养基改良与开发。", "en": "Kusada Life Co., Ltd. researches, develops, manufactures and sells products for microbial culture and testing, with a focus on pharmaceutical quality control and microbiological testing. In particular, we are improving and developing culture media for the direct culture method of mycoplasma testing under the pharmacopoeias."}, "製品・技術を見る": {"zh": "查看产品与技术", "en": "Products & Technology"}, "設立": {"zh": "成立", "en": "Founded"}, "2026年10月22日": {"zh": "2026年10月22日", "en": "October 22, 2026"}, "本店所在地": {"zh": "总部所在地", "en": "Head Office"}, "大阪市北区芝田（梅田）": {"zh": "大阪市北区芝田（梅田）", "en": "Shibata, Kita-ku, Osaka (Umeda)"}, "主な分野": {"zh": "主要领域", "en": "Field"}, "医薬品の品質管理・微生物検査": {"zh": "药品质量管理・微生物检测", "en": "Pharmaceutical QC & microbiological testing"}, "現在の体制": {"zh": "当前体制", "en": "Current Setup"}, "研究開発・製造は中国・上海": {"zh": "研发・生产位于中国上海", "en": "R&D and manufacturing in Shanghai, China"}, "正式販売に向けて準備中": {"zh": "正在筹备正式销售", "en": "Preparing for official sales launch"}, "BUSINESS — 事業内容": {"zh": "BUSINESS — 业务内容", "en": "BUSINESS"}, "培養と検査を軸に、": {"zh": "以培养与检测为核心，", "en": "Research and development"}, "四つの領域で研究開発を行います": {"zh": "在四大领域开展研发", "en": "across four domains"}, "定款に定める事業目的と事業計画に基づく、当社の事業領域です。": {"zh": "以下为依据公司章程所定事业目的与事业计划的业务领域。", "en": "Our business domains, as set out in our articles of incorporation and business plan."}, "微生物培養・検査関連製品": {"zh": "微生物培养・检测相关产品", "en": "Microbial Culture & Testing Products"}, "微生物培養および検査に関連する製品の研究開発、製造、販売を行います。医薬品の品質管理・微生物検査の現場で求められる培地を中心に取り扱います。": {"zh": "从事微生物培养及检测相关产品的研发、生产与销售，核心产品为满足药品质量管理与微生物检测现场需求的培养基。", "en": "We research, develop, manufacture and sell products related to microbial culture and testing, centred on culture media required in pharmaceutical quality control and microbiological testing."}, "特殊な微生物向け培地": {"zh": "面向特殊微生物的培养基", "en": "Media for Fastidious Microorganisms"}, "マイコプラズマをはじめ、培養が困難な微生物を対象とする培地の研究開発を行います。食用菌類の培養用培地も研究対象としています。": {"zh": "研发以支原体为代表的难培养微生物用培养基，食用菌培养用培养基亦为研究对象。", "en": "We develop culture media for microorganisms that are difficult to cultivate, including mycoplasma. Media for edible fungi are also among our research subjects."}, "機能性食品・一般食品": {"zh": "功能性食品・一般食品", "en": "Functional & General Foods"}, "機能性食品および一般食品の研究開発、製造、販売を事業目的の一つとしています。": {"zh": "功能性食品及一般食品的研发、生产与销售为公司事业目的之一。", "en": "The research, development, manufacture and sale of functional and general foods is one of our stated business purposes."}, "体外診断用医薬品・検査試薬": {"zh": "体外诊断药品・检测试剂", "en": "In Vitro Diagnostics & Testing Reagents"}, "体外診断用医薬品および検査試薬の研究開発、製造、販売を事業目的の一つとしています。": {"zh": "体外诊断药品及检测试剂的研发、生产与销售为公司事业目的之一。", "en": "The research, development, manufacture and sale of in vitro diagnostic products and testing reagents is one of our stated business purposes."}, "PRODUCTS & TECHNOLOGY — 製品・技術": {"zh": "PRODUCTS & TECHNOLOGY — 产品与技术", "en": "PRODUCTS & TECHNOLOGY"}, "マイコプラズマ検査用培地を中心に": {"zh": "以支原体检测培养基为核心", "en": "Centred on Mycoplasma Testing Media"}, "現在は研究開発の段階です。正式販売に向けて、試用サンプルによる評価とフィードバックの収集を進めています。": {"zh": "目前处于研发阶段。为筹备正式销售，我们正通过试用样品收集评价与反馈。", "en": "We are currently in the research and development stage. Ahead of the official sales launch, we are gathering evaluations and feedback through trial samples."}, "開発中 ・ 中心製品": {"zh": "开发中 ・ 核心产品", "en": "In Development — Core Product"}, "マイコプラズマ検査用培地": {"zh": "支原体检测培养基", "en": "Mycoplasma Testing Culture Medium"}, "医薬品の品質管理において、マイコプラズマ汚染の確認は欠かせない検査の一つです。当社は、欧米および日本の薬局方におけるマイコプラズマ検査の": {"zh": "在药品质量管理中，支原体污染的确认是不可或缺的检测之一。本公司正推进适用于欧美及日本药典支原体检查法", "en": "Confirming the absence of mycoplasma contamination is an essential test in pharmaceutical quality control. We are advancing the improvement and development of a culture medium for the mycoplasma test under the European, US and Japanese pharmacopoeias — specifically,"}, "第1法（直接培養法）": {"zh": "第一法（直接培养法）", "en": "Method 1 (the direct culture method)"}, "に対応する培地の改良・開発を推進しています。": {"zh": "的培养基改良与开发。", "en": "."}, "対応する検査法": {"zh": "对应检查法", "en": "Applicable Method"}, "薬局方のマイコプラズマ検査 第1法（直接培養法）": {"zh": "药典支原体检查 第一法（直接培养法）", "en": "Pharmacopoeial mycoplasma test, Method 1 (direct culture)"}, "想定される用途": {"zh": "预期用途", "en": "Intended Use"}, "現在の段階": {"zh": "当前阶段", "en": "Current Stage"}, "改良・開発を推進中": {"zh": "改良・开发推进中", "en": "Improvement and development in progress"}, "製品例": {"zh": "产品示例", "en": "Product Examples"}, "M-Frey-Y（100ml）／ M-Frey-X（評価・デモ用）": {"zh": "M-Frey-Y（100ml）／ M-Frey-X（评估・演示用）", "en": "M-Frey-Y (100 ml) / M-Frey-X (evaluation & demo)"}, "現在の取り組み：": {"zh": "当前举措：", "en": "Current efforts:"}, "研究開発・製造は中国・上海で行い、北米の一部顧客へ試用サンプルを提供しています。評価とフィードバックを収集し、製品の改良に反映しながら、正式販売に向けて準備を進めています。": {"zh": "研发与生产在中国上海进行，并向北美部分客户提供试用样品。我们收集评价与反馈并反映到产品改良中，同时筹备正式销售。", "en": "R&D and manufacturing take place in Shanghai, China, and trial samples are being provided to selected customers in North America. We collect their evaluations and feedback, reflect them in product improvements, and prepare for the official sales launch."}, "培養が困難な微生物向け培地": {"zh": "难培养微生物用培养基", "en": "Media for Fastidious Microorganisms"}, "通常の条件では育ちにくい微生物を対象に、培養条件と培地組成の検討を行う研究開発を進めています。": {"zh": "针对在通常条件下难以生长的微生物，开展培养条件与培养基组成的研发。", "en": "For microorganisms that grow poorly under ordinary conditions, we conduct R&D on culture conditions and medium formulations."}, "食用菌類培養用培地": {"zh": "食用菌培养用培养基", "en": "Media for Edible Fungi"}, "食用菌類の培養に用いる培地についても、研究開発の対象としています。微生物培養で培った知見を、食品分野へ広げる取り組みです。": {"zh": "食用菌培养用培养基亦为研发对象，致力于将微生物培养积累的经验拓展至食品领域。", "en": "Culture media for edible fungi are also a subject of our R&D, extending the expertise gained in microbial culture into the food field."}, "検査試薬・関連製品": {"zh": "检测试剂・相关产品", "en": "Testing Reagents & Related Products"}, "体外診断用医薬品・検査試薬を含む、微生物検査に関連する製品の研究開発、製造、販売を事業の柱の一つとして位置づけています。": {"zh": "将包括体外诊断药品、检测试剂在内的微生物检测相关产品的研发、生产与销售定位为公司支柱业务之一。", "en": "The R&D, manufacture and sale of products related to microbiological testing, including in vitro diagnostics and testing reagents, is positioned as one of the pillars of our business."}, "SUPPORT — 技術サポート": {"zh": "SUPPORT — 技术支持", "en": "SUPPORT"}, "マイコプラズマ検査の実務を、": {"zh": "为支原体检测实务，", "en": "Supporting mycoplasma testing practice"}, "技術面から支援します": {"zh": "提供技术支持", "en": "with technical expertise"}, "KUSADAグループの技術サポートで蓄積した知見から、検査現場でよくある疑問への考え方を紹介します。詳細なFAQと技術動画は、KUSADAグローバルサイトでも公開しています。": {"zh": "结合KUSADA集团技术支持中积累的经验，介绍检测现场常见疑问的应对思路。详细FAQ与技术视频亦在KUSADA全球网站公开。", "en": "Drawing on the know-how accumulated through the KUSADA Group's technical support, we present approaches to questions commonly raised in testing practice. Detailed FAQs and technical videos are also available on the KUSADA global website."}, "再現性について": {"zh": "关于重现性", "en": "Reproducibility"}, "施設間・作業者間で結果がぶれる主因は、人的な操作のばらつきです。詳細でありながら複雑すぎないSOPの整備、陰性対照の常時設定、12時間ごとの確認といった標準化が、再現性の向上につながります。": {"zh": "不同机构、不同操作者之间结果出现差异的主要原因在于人工操作的波动。制定详细但不过度复杂的SOP、始终设置阴性对照、每12小时确认等标准化措施，有助于提高重现性。", "en": "The main cause of inconsistent results between laboratories and operators is variation in manual operation. Standardisation — detailed yet uncomplicated SOPs, always including a negative control, and checks every 12 hours — improves reproducibility."}, "検出できる菌種の範囲": {"zh": "可检测菌种范围", "en": "Range of Detectable Species"}, "すべてのマイコプラズマ種を検出できる単一の方法はありません。まず汚染が疑われる菌種を特定し、培養法で十分かどうかを判断することが重要です。培地の組成は継続的に改良・更新を続けています。": {"zh": "不存在能检测所有支原体菌种的单一方法。首先特定可能污染的菌种，再判断培养法是否足够，十分重要。培养基组成亦在持续改良与更新。", "en": "No single method can detect all mycoplasma species. It is important first to identify the species likely to contaminate, then judge whether culture alone is sufficient. Our medium formulations are continuously improved and updated."}, "結果の判定": {"zh": "结果判定", "en": "Interpreting Results"}, "陽性の判定は寒天培地上のコロニーを基準とし、液体培地の色調変化は補助的な指標にとどまります。少なくとも1日1回は観察し、一過性の生育を見逃さないよう速やかにプレートへ継代します。": {"zh": "阳性判定以琼脂培养基上的菌落为准，液体培养基的颜色变化仅为辅助指标。至少每天观察一次，并及时转种至平板，以免漏检一过性生长。", "en": "A positive result is judged by colonies on agar medium; colour change in liquid medium is only a supportive indicator. Observe at least once a day and subculture promptly onto plates so transient growth is not missed."}, "サンプルの取り扱い・前処理": {"zh": "样品处理・前处理", "en": "Sample Handling & Preparation"}, "保存状態が結果を左右します。サンプルは低温で保管し、3日以内に検査してください。抗生物質や阻害物質の影響が疑われる場合は、ろ過によりマイコプラズマを回収し、再培養する方法が有効です。": {"zh": "保存状态直接影响结果。样品应低温保存并在3天内检测。如怀疑受抗生素或抑制物质影响，可通过过滤回收支原体后再培养。", "en": "Storage conditions determine the result. Keep samples cold and test within 3 days. If antibiotics or inhibitory substances are suspected, filtering to collect the mycoplasma and reculturing is an effective approach."}, "薬局方・規制への対応": {"zh": "药典・法规对应", "en": "Pharmacopoeias & Regulations"}, "主要な参照規格は、USP <63>（Mycoplasma Tests）、EP 2.6.7、日本薬局方のマイコプラズマ試験、ICH Q5D、FDAのバイオロジクス向け要求事項です。薬局方ごとにバリデーションに必要な菌種や基準に若干の差があるため、実務では培地とSOPの最適化が欠かせません。": {"zh": "主要参考标准为USP <63>（支原体检查）、EP 2.6.7、日本药典支原体试验、ICH Q5D及FDA对生物制品的要求。各药典在验证所需菌种与标准上略有差异，因此实务中培养基与SOP的优化不可或缺。", "en": "The key reference standards are USP <63> (Mycoplasma Tests), EP 2.6.7, the Japanese Pharmacopoeia mycoplasma test, ICH Q5D, and FDA requirements for biologics. Because the pharmacopoeias differ slightly in the species and criteria required for validation, optimising the medium and SOPs is essential in practice."}, "COA・SDSの入手方法": {"zh": "COA・SDS获取方法", "en": "Obtaining COA / SDS"}, "製品のCOA（分析証明書）とSDS（安全データシート）は、製品コードとロット番号により、KUSADAグローバルサイトの品質文書ページからダウンロードできます。": {"zh": "产品的COA（分析证书）与SDS（安全数据表）可凭产品代码与批号，从KUSADA全球网站的品质文件页面下载。", "en": "Product COAs (Certificates of Analysis) and SDSs (Safety Data Sheets) can be downloaded from the quality documents page of the KUSADA global website using the product code and lot number."}, "QUALITY — 品質保証": {"zh": "QUALITY — 品质保证", "en": "QUALITY"}, "品質は偶然ではなく、": {"zh": "品质并非偶然，", "en": "Quality is not a coincidence —"}, "体系的な管理の結果です": {"zh": "而是系统化管理的成果", "en": "it is the result of systematic management"}, "細菌培養培地の製造において、私たちは「品質は偶然ではなく、体系的な管理の結果である」と考え、国際品質マネジメント規格": {"zh": "在细菌培养基的生产中，我们秉持“品质并非偶然，而是系统化管理的成果”这一理念，依据国际质量管理标准", "en": "In manufacturing bacterial culture media, we hold that “quality is not a coincidence, but the result of systematic management,” and we have built a manufacturing system in line with the principles of the international quality management standard"}, "の原則に沿った製造体制を構築しています。医薬品・バイオ関連分野向けの製品群については、製品規格への適合にとどまらず、工程ごとのリスクベースの考え方、PDCAサイクルの徹底、トレーサビリティの確保を通じて、科学的で体系的な品質保証に取り組んでいます。": {"zh": "的原则建立生产体制。对于药品与生物相关领域的产品群，我们不仅追求符合产品规格，更通过各工序基于风险的思维、PDCA循环的彻底执行与可追溯性的确保，推进科学、系统的品质保证。", "en": ". For product groups intended for the pharmaceutical and bio-related fields, we pursue scientific and systematic quality assurance not only through conformity to product specifications, but through risk-based thinking for each process, thorough implementation of the PDCA cycle, and ensured traceability."}, "品質保証部門は、生産ロットごとに製造記録を全件レビューし、原材料受入時のCoA確認から最終製品の出荷判定まで、ISO 9001が求める品質マネジメントの原則を全工程に徹底しています。私たちが提供する培地は、単なる製品ではなく、国際規格に裏打ちされた管理体制から生まれる「信頼の結晶」として、世界中の製薬企業・検査機関・研究施設に安心してお使いいただける品質を保証します。": {"zh": "品质保证部门对每个生产批次的制造记录进行全数审查，从原材料入库时的CoA确认到最终产品的出厂判定，在所有工序中彻底贯彻ISO 9001所要求的质量管理原则。我们提供的培养基不仅是产品，更是源于国际标准管理体制的“信赖的结晶”，其品质可供全球制药企业、检测机构与研究设施安心使用。", "en": "Our quality assurance department reviews the manufacturing records of every production lot in full, and applies the quality management principles required by ISO 9001 across all processes, from checking the CoA when raw materials are received to the final decision on whether a product may be shipped. The media we provide are not merely products: as “crystals of trust” born of a management system backed by international standards, their quality is guaranteed for confident use by pharmaceutical companies, testing organisations and research facilities around the world."}, "品質関連ファイル（ISO・COA）のダウンロード": {"zh": "下载品质相关文件（ISO・COA）", "en": "Download Quality Files (ISO / COA)"}, "EXPANSION — 事業展開": {"zh": "EXPANSION — 事业拓展", "en": "EXPANSION"}, "大阪を拠点に、欧米市場へ": {"zh": "以大阪为据点，进军欧美市场", "en": "From Osaka to Western Markets"}, "日本（大阪）を、欧米市場——特に北米——への展開を進める国際貿易・事業運営の拠点と位置づけています。以下はいずれも計画・予定です。": {"zh": "我们将日本（大阪）定位为进军欧美市场——尤其是北美——的国际贸易与事业运营据点。以下均为计划・预定事项。", "en": "Osaka, Japan serves as our base for international trade and business operations as we expand into Western markets, particularly North America. The following are plans and intentions."}, "第1段階 ・ 計画": {"zh": "第一阶段 ・ 计划", "en": "Phase 1 — Planned"}, "海外市場の開拓": {"zh": "开拓海外市场", "en": "Developing Overseas Markets"}, "欧米市場（特に北米）の開拓": {"zh": "开拓欧美市场（尤其是北美）", "en": "Development of Western markets, especially North America"}, "展示会・専門会議への参加": {"zh": "参加展会・专业会议", "en": "Participation in exhibitions and specialist conferences"}, "顧客対応とマーケティングの推進": {"zh": "推进客户服务与市场推广", "en": "Customer support and marketing"}, "第2段階 ・ 計画": {"zh": "第二阶段 ・ 计划", "en": "Phase 2 — Planned"}, "日本国内の体制づくり": {"zh": "构建日本国内体制", "en": "Building Our Japan Operations"}, "日本国内での製造体制の構築を段階的に進める": {"zh": "分阶段构建日本国内生产体制", "en": "Gradually building a manufacturing base in Japan"}, "品質検査体制の構築を段階的に進める": {"zh": "分阶段构建品质检测体制", "en": "Gradually building a quality testing framework in Japan"}, "研究開発・製造は中国・上海で行っています。大阪の本店は、海外顧客との取引や事業運営の窓口として機能します。今後は上記の計画に沿って、日本国内の体制づくりも段階的に進める予定です。": {"zh": "研发与生产在中国上海进行。大阪总部作为与海外客户交易及事业运营的窗口。今后将按上述计划，分阶段推进日本国内体制的构建。", "en": "R&D and manufacturing take place in Shanghai, China. The Osaka head office serves as the window for transactions with overseas customers and for business operations. In line with the plans above, we will also gradually build our operations within Japan."}, "NETWORK — 販売・技術ネットワーク": {"zh": "NETWORK — 销售・技术网络", "en": "NETWORK"}, "日本・中国・米国を結ぶ": {"zh": "连接日本、中国与美国的", "en": "Linking Japan, China and the USA:"}, "販売・技術支援体制": {"zh": "销售・技术支持体制", "en": "a sales and technical support network"}, "KUSADAグループは、日本（大阪）を事業運営の拠点とし、中国・上海の研究開発・製造拠点、米国の技術サポート代理店と連携しています。": {"zh": "KUSADA集团以日本（大阪）为事业运营据点，与中国上海的研发・生产基地及美国技术支持代理商协同合作。", "en": "The KUSADA Group is based in Osaka, Japan for business operations, working with its R&D and manufacturing base in Shanghai, China, and a technical support agent in the United States."}, "JAPAN — 日本": {"zh": "JAPAN — 日本", "en": "JAPAN"}, "本店・事業運営拠点": {"zh": "总部・事业运营据点", "en": "Head office & business operations base"}, "〒530-0012 大阪府大阪市北区芝田二丁目8-11 共栄ビル3階": {"zh": "〒530-0012 大阪府大阪市北区芝田二丁目8-11 共荣大厦3层", "en": "3F Kyoei Bldg., 2-8-11 Shibata, Kita-ku, Osaka 530-0012, Japan"}, "メール：kusadalife@gmail.com": {"zh": "邮箱：kusadalife@gmail.com", "en": "Email: kusadalife@gmail.com"}, "CHINA — 中国": {"zh": "CHINA — 中国", "en": "CHINA"}, "研究開発・製造／中国販売窓口": {"zh": "研发・生产／中国销售窗口", "en": "R&D and manufacturing / China sales office"}, "中華人民共和国上海市楊浦区政立路580弄44号203室": {"zh": "中华人民共和国上海市杨浦区政立路580弄44号203室", "en": "Room 203, No. 44, Lane 580, Zhengli Road, Yangpu District, Shanghai, China"}, "電話：+86-21-35350558": {"zh": "电话：+86-21-35350558", "en": "Tel: +86-21-35350558"}, "USA — 米国": {"zh": "USA — 美国", "en": "USA"}, "北米地域の技術サポート代理店": {"zh": "北美地区技术支持代理商", "en": "Technical support agent for North America"}, "電話：(804)-529-2296": {"zh": "电话：(804)-529-2296", "en": "Tel: (804)-529-2296"}, "動画・セミナー：": {"zh": "视频・研讨会：", "en": "Videos & webinars:"}, "KUSADAマイコプラズマ検出培地のオンライン製品発表会（26分44秒・日本語）や、培養法の実践シリーズ動画（接種・観察・保存・阻害因子の除去など）を、KUSADAグローバルサイトで公開しています。": {"zh": "KUSADA支原体检测培养基在线产品发布会（26分44秒・日语）及培养法实践系列视频（接种、观察、保存、抑制因子去除等）在KUSADA全球网站公开。", "en": "The KUSADA mycoplasma detection medium online product launch (26 min 44 s, Japanese) and the practical culture-method video series (inoculation, observation, preservation, removing inhibitory factors, and more) are available on the KUSADA global website."}, "動画・ウェビナーを見る →": {"zh": "观看视频・网络研讨会 →", "en": "Watch videos & webinars →"}, "COMPANY — 会社概要": {"zh": "COMPANY — 公司概要", "en": "COMPANY"}, "社名": {"zh": "公司名称", "en": "Company Name"}, "Kusada Life Co., Ltd.（ブランド：KUSADA）": {"zh": "Kusada Life Co., Ltd.（品牌：KUSADA）", "en": "Kusada Life Co., Ltd. (brand: KUSADA)"}, "資本金": {"zh": "注册资本", "en": "Capital"}, "100万円": {"zh": "100万日元", "en": "JPY 1,000,000"}, "代表取締役": {"zh": "代表董事", "en": "Representative Directors"}, "田村 優一": {"zh": "田村优一", "en": "Yuichi Tamura"}, "陳 秋傑": {"zh": "陈秋杰", "en": "Chen Qiujie"}, "〒530-0012": {"zh": "〒530-0012", "en": "530-0012"}, "大阪府大阪市北区芝田二丁目8-11 共栄ビル3階": {"zh": "大阪府大阪市北区芝田二丁目8-11 共荣大厦3层", "en": "3F Kyoei Bldg., 2-8-11 Shibata, Kita-ku, Osaka, Japan"}, "微生物培養および検査関連製品の研究開発、製造、販売／機能性食品・一般食品の研究開発、製造、販売／体外診断用医薬品・検査試薬の研究開発、製造、販売 ほか": {"zh": "微生物培养及检测相关产品的研发、生产、销售／功能性食品・一般食品的研发、生产、销售／体外诊断药品・检测试剂的研发、生产、销售 等", "en": "Research, development, manufacture and sale of microbial culture and testing products; of functional and general foods; and of in vitro diagnostics and testing reagents, among others."}, "メール": {"zh": "邮箱", "en": "Email"}, "大阪・梅田に拠点を置きます": {"zh": "据点位于大阪・梅田", "en": "Based in Umeda, Osaka"}, "本店は大阪市北区芝田——梅田エリアにあります。国際貿易・事業運営の拠点として、この地から欧米市場への展開を進めます。": {"zh": "总部位于大阪市北区芝田——梅田地区。作为国际贸易与事业运营的据点，我们将从这里进军欧美市场。", "en": "Our head office is in Shibata, Kita-ku, Osaka — the Umeda area. From this base for international trade and business operations, we will expand into Western markets."}, "地図で場所を確認する →": {"zh": "在地图上确认位置 →", "en": "View on map →"}, "CONTACT — お問い合わせ": {"zh": "CONTACT — 联系我们", "en": "CONTACT"}, "製品・事業に関するお問い合わせは、メールにてご連絡ください。": {"zh": "有关产品与业务的咨询，请通过邮件联系。", "en": "For enquiries about our products and business, please contact us by email."}, "メールを送る": {"zh": "发送邮件", "en": "Send an Email"}, "メールアドレスをコピー": {"zh": "复制邮箱地址", "en": "Copy Email Address"}, "試用サンプルの評価にご協力いただいているお客様からのフィードバックも、こちらで受け付けています。": {"zh": "我们亦在此接收协助试用样品评价的客户所提供的反馈。", "en": "We also welcome feedback here from customers cooperating in the evaluation of trial samples."}, "所在地": {"zh": "所在地", "en": "Address"}, "クサダライフ株式会社 — Kusada Life Co., Ltd.": {"zh": "クサダライフ株式会社 — Kusada Life Co., Ltd.", "en": "Kusada Life Co., Ltd."}, "微生物培養および検査関連製品の研究開発・製造・販売": {"zh": "微生物培养及检测相关产品的研发、生产、销售", "en": "R&D, manufacture and sale of microbial culture and testing products"}, "関連サイト：": {"zh": "相关网站：", "en": "Related site:"}, "KUSADA グローバルサイト": {"zh": "KUSADA 全球网站", "en": "KUSADA Global Website"}, "© 2026 クサダライフ株式会社": {"zh": "© 2026 クサダライフ株式会社", "en": "© 2026 Kusada Life Co., Ltd."}, "メールアドレスをコピーしました": {"zh": "已复制邮箱地址", "en": "Email address copied"}, "YouTubeチャンネルを見る": {"zh": "观看 YouTube 频道", "en": "Watch on YouTube"}, "KUSADA-Mycoplasma チャンネル": {"zh": "KUSADA-Mycoplasma 频道", "en": "KUSADA-Mycoplasma Channel"}, "KUSADA 製品ラインナップ": {"zh": "KUSADA 产品阵容", "en": "KUSADA Product Lineup"}, "KUSADAブランドの主な製品群です。各製品の詳細・仕様はグローバルサイトでご案内しています。": {"zh": "以下为KUSADA品牌的主要产品群。各产品的详情与规格请见全球网站。", "en": "The main KUSADA brand product lines. Details and specifications for each product are available on the global website."}, "液体培地（ブロス）": {"zh": "液体培养基（肉汤）", "en": "Liquid Media (Broths)"}, "寒天培地（アガー）": {"zh": "琼脂培养基", "en": "Agar Media"}, "培地成分・関連試薬": {"zh": "培养基成分・相关试剂", "en": "Medium Components & Related Reagents"}, "定量マイコプラズマ標準品": {"zh": "支原体定量标准品", "en": "Quantitative Mycoplasma Standards"}, "製品の詳細はグローバルサイトへ →": {"zh": "产品详情见全球网站 →", "en": "Product details on the global site →"}, "HISTORY — ブランドの歩み": {"zh": "HISTORY — 品牌历程", "en": "HISTORY"}, "2004年から続く、微生物培養の取り組み": {"zh": "始于2004年的微生物培养之路", "en": "Working in Microbial Culture Since 2004"}, "KUSADAブランドの沿革です。研究開発の歩みは、中国・上海の研究開発拠点とグループ各社が担ってきました。": {"zh": "以下为KUSADA品牌的沿革。研发历程由中国上海的研发基地与集团各公司共同承担。", "en": "The history of the KUSADA brand. Its research and development has been carried forward by the R&D base in Shanghai, China, and group companies."}, "千葉県に研究所を設立し、研究活動を開始": {"zh": "在千叶县设立研究所，开启研究活动", "en": "Established a research institute in Chiba Prefecture and began research activities"}, "日本薬局方・米国薬局方（JP／USP）に対応する寒天培地を開発": {"zh": "开发符合日本药典与美国药典（JP／USP）的琼脂培养基", "en": "Developed agar media compliant with the Japanese and US Pharmacopoeias (JP / USP)"}, "工場を開設し、寒天培地の製造を開始。社名をKusada Lifeに変更": {"zh": "开设工厂，开始生产琼脂培养基。公司更名为Kusada Life", "en": "Opened a factory and began manufacturing agar media. The company name was changed to Kusada Life"}, "上海潔暁生物科技（Shanghai JieXiao）と中国での試験販売契約を締結": {"zh": "与上海洁晓生物科技（Shanghai JieXiao）签订中国试验销售合同", "en": "Signed a trial sales agreement with Shanghai JieXiao Biological Technology for the Chinese market"}, "Rocheとマイコプラズマ否定試験のオンライン会議を共催し、第1法（直接培養法）を担当": {"zh": "与Roche联合举办支原体否定试验线上会议，负责第一法（直接培养法）部分", "en": "Co-hosted an online conference on mycoplasma negation testing with Roche, presenting Method 1 (the direct culture method)"}, "米国Biofargo Inc.と提携し、北米での事業展開を開始": {"zh": "与美国Biofargo Inc.达成合作，启动北美业务拓展", "en": "Partnered with Biofargo Inc. (USA) and began business development in North America"}, "日本法人クサダライフ株式会社を大阪市に設立": {"zh": "在大阪市设立日本法人クサダライフ株式会社", "en": "Established the Japanese corporation, Kusada Life Co., Ltd., in Osaka"}, "代理店募集：": {"zh": "代理商招募：", "en": "Dealers wanted:"}, "日本国内での販売パートナー（代理店）を募集しています。関心のある事業者様は、お問い合わせよりご連絡ください。": {"zh": "我们正在招募日本国内的销售合作伙伴（代理商）。有意向的企业请通过咨询页面与我们联系。", "en": "We are seeking sales partners (dealers) within Japan. Interested companies are welcome to contact us via the enquiry page."}, "KUSADA グローバルサイトはこちら →": {"zh": "前往 KUSADA 全球网站 →", "en": "Visit the KUSADA Global Website →"}, "製品の詳細仕様、技術FAQ、製品動画、COA（分析証明書）のダウンロードは、KUSADAグローバルサイトでご案内しています。": {"zh": "产品详细规格、技术FAQ、产品视频、COA（分析证书）下载，均在KUSADA全球网站提供。", "en": "Detailed product specifications, technical FAQs, product videos and COA (Certificate of Analysis) downloads are available on the KUSADA global website."}, "KUSADAグローバルサイトへ": {"zh": "前往 KUSADA 全球网站", "en": "Go to the KUSADA Global Website"}};
+  function norm(s){ return s.replace(/\s+/g,' ').trim(); }
+  var nodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(n){
+      if(!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = n.parentNode;
+      if(p && (p.tagName==='SCRIPT' || p.tagName==='STYLE')) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var n;
+  while(n = walker.nextNode()){ nodes.push({node:n, ja:n.nodeValue, key:norm(n.nodeValue)}); }
+  var titleJa = document.title;
+  function apply(lang){
+    document.documentElement.lang = (lang==='zh' ? 'zh-CN' : lang);
+    for(var i=0;i<nodes.length;i++){
+      var it = nodes[i];
+      if(lang==='ja'){ it.node.nodeValue = it.ja; }
+      else{
+        var tr = I18N[it.key];
+        if(tr && tr[lang]){ it.node.nodeValue = tr[lang]; }
+        else{ it.node.nodeValue = it.ja; }
+      }
+    }
+    var tt = I18N[norm(titleJa)];
+    document.title = (lang!=='ja' && tt && tt[lang]) ? tt[lang] : titleJa;
+    var btns = document.querySelectorAll('.lang-dd-menu button');
+    for(var j=0;j<btns.length;j++){ btns[j].classList.toggle('active', btns[j].getAttribute('data-lang')===lang); }
+    var cur = document.getElementById('langCurrent');
+    if(cur){ cur.textContent = (lang==='zh' ? '中文' : (lang==='en' ? 'English' : '日本語')); }
+    try{ localStorage.setItem('kusada-lang', lang); }catch(e){}
+  }
+  var saved = 'ja';
+  try{ saved = localStorage.getItem('kusada-lang') || 'ja'; }catch(e){}
+  if(saved!=='ja' && saved!=='zh' && saved!=='en') saved = 'ja';
+  var dd = document.getElementById('langDd');
+  var lbtn = document.getElementById('langBtn');
+  if(dd && lbtn){
+    lbtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = dd.classList.toggle('open');
+      lbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function(e){
+      if(!dd.contains(e.target)){ dd.classList.remove('open'); lbtn.setAttribute('aria-expanded','false'); }
+    });
+  }
+  var btns = document.querySelectorAll('.lang-dd-menu button');
+  for(var j=0;j<btns.length;j++){
+    btns[j].addEventListener('click', function(){
+      apply(this.getAttribute('data-lang'));
+      if(dd){ dd.classList.remove('open'); lbtn.setAttribute('aria-expanded','false'); }
+    });
+  }
+  if(saved!=='ja') apply(saved);
+})();
+</script>
+<a class="global-fab" href="https://www.kusada-life.jp/" target="_blank" rel="noopener"><span aria-hidden="true">🌐 </span>KUSADA グローバルサイト</a>
 </body>
 </html>
