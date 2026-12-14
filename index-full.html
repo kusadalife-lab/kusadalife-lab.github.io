@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="クサダライフ株式会社（Kusada Life Co., Ltd.）— 大阪を拠点に、微生物培養および検査関連製品、マイコプラズマ検査用培地の研究開発・製造・販売を行う企業です。" />
+<link rel="icon" href="data:," />
+<title>クサダライフ株式会社 | Kusada Life Co., Ltd.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg2:#f2f6f7; --bg3:#e8eff1;
+  --ink:#13262e; --muted:#5a6d75; --line:#d9e3e6;
+  --teal:#0e6b6e; --teal-dark:#0a3d4a; --teal-light:#e6f2f2;
+  --accent:#c08a2d;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(10,61,74,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0d171b; --bg2:#122127; --bg3:#162a31;
+    --ink:#e8f0f2; --muted:#a7bcc2; --line:#243a42;
+    --teal:#3db3b0; --teal-dark:#7fd1cf; --teal-light:#14343a;
+    --accent:#d9a44a; --card:#122127; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{margin:0;font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:40px;height:40px;border-radius:10px;background:var(--teal-dark);color:#fff;display:grid;place-items:center;font-weight:900;letter-spacing:.06em;font-size:15px;flex:none}
+@media (prefers-color-scheme: dark){ .brand-mark{background:var(--teal);color:#06262b} }
+.brand-name{line-height:1.25}
+.brand-name strong{font-size:16px;letter-spacing:.04em;display:block}
+.brand-name span{font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+nav.main{display:flex;gap:4px;align-items:center}
+nav.main a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+nav.main a:hover{background:var(--bg2)}
+nav.main a.cta{background:var(--teal-dark);color:#fff;margin-left:8px}
+@media (prefers-color-scheme: dark){ nav.main a.cta{background:var(--teal);color:#06262b} }
+.menu-btn{display:none;background:var(--bg2);border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;font-size:20px;color:var(--ink);cursor:pointer}
+@media (max-width:820px){
+  nav.main{display:none;position:absolute;left:16px;right:16px;top:72px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:10px;flex-direction:column;align-items:stretch}
+  nav.main.open{display:flex}
+  nav.main a{justify-content:flex-start}
+  nav.main a.cta{margin-left:0;text-align:center;justify-content:center}
+  .menu-btn{display:grid;place-items:center}
+  header{position:sticky}
+}
+/* hero */
+.hero{background:var(--teal-dark);color:#fff;overflow:hidden}
+@media (prefers-color-scheme: dark){ .hero{background:#0a2e38} }
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:0;max-width:1120px;margin:0 auto}
+.hero-text{padding:56px 20px 52px 20px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;font-weight:700;color:#9fd8d5;border:1px solid rgba(255,255,255,.28);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(28px,4.6vw,44px);line-height:1.35;margin:0 0 18px;font-weight:700}
+.hero h1 em{font-style:normal;color:#8fd8d2}
+.hero p.lead{font-size:16px;line-height:1.9;color:#d7e8ea;margin:0 0 26px;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent}
+.btn-primary{background:#fff;color:#0a3d4a}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-photo{min-height:320px}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+@media (max-width:820px){ .hero-in{grid-template-columns:1fr} .hero-photo{min-height:240px;max-height:300px} .hero-text{padding:40px 20px 36px} }
+/* facts */
+.facts{border-bottom:1px solid var(--line);background:var(--bg)}
+.facts-in{display:grid;grid-template-columns:repeat(4,1fr);}
+.fact{padding:20px 18px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:none}
+.fact dt{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:700;margin-bottom:4px}
+.fact dd{margin:0;font-weight:700;font-size:15px;line-height:1.5}
+@media (max-width:820px){ .facts-in{grid-template-columns:1fr 1fr} .fact{border-top:1px solid var(--line)} .fact:nth-child(-n+2){border-top:none} .fact:nth-child(odd){border-left:none} }
+/* sections */
+section{padding:64px 0}
+section.alt{background:var(--bg2)}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-label{font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--teal);margin:0 0 10px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(24px,3.4vw,32px);line-height:1.4;margin:0 0 12px}
+.sec-head p{color:var(--muted);margin:0;font-size:15px}
+/* business list */
+.biz-list{border-top:1px solid var(--line)}
+.biz-row{display:grid;grid-template-columns:64px 1fr 1.1fr;gap:20px;padding:26px 4px;border-bottom:1px solid var(--line);align-items:start}
+.biz-num{font-family:"Noto Serif JP",serif;font-size:26px;color:var(--teal);font-weight:700;line-height:1.2}
+.biz-row h3{margin:0;font-size:17px;line-height:1.5}
+.biz-row p{margin:0;color:var(--muted);font-size:14.5px}
+@media (max-width:700px){ .biz-row{grid-template-columns:44px 1fr} .biz-row p{grid-column:2} }
+/* product */
+.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media (max-width:820px){ .product-grid{grid-template-columns:1fr} }
+.product-main{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.product-main img{aspect-ratio:2/1;object-fit:cover;width:100%}
+.product-body{padding:26px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;background:var(--teal-light);color:var(--teal);padding:5px 10px;border-radius:999px;margin-bottom:12px}
+.product-body h3{margin:0 0 10px;font-size:20px;line-height:1.5}
+.product-body p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.spec{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.spec li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.spec li b{flex:0 0 118px;color:var(--ink)}
+.spec li span{color:var(--muted)}
+.status-box{background:var(--teal-light);border-radius:12px;padding:18px 20px;margin-top:18px;font-size:14px}
+.status-box strong{color:var(--teal-dark)}
+@media (prefers-color-scheme: dark){ .status-box strong{color:var(--teal)} }
+.side-stack{display:grid;gap:20px}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.side-card.with-photo{padding:0;overflow:hidden}
+.side-card.with-photo img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.side-card.with-photo .pad{padding:20px 24px 24px}
+.side-card h3{margin:0 0 8px;font-size:17px}
+.side-card p{margin:0;color:var(--muted);font-size:14.5px}
+/* timeline */
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:820px){ .timeline{grid-template-columns:1fr} }
+.phase{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.phase .when{font-family:"Noto Serif JP",serif;font-size:28px;color:var(--teal);font-weight:700;line-height:1.2}
+.phase .phase-label{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted);margin:6px 0 14px}
+.phase h3{margin:0 0 12px;font-size:18px;line-height:1.55}
+.phase ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.phase ul li{margin-bottom:6px}
+.now-box{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+@media (max-width:820px){ .now-box{grid-template-columns:1fr} }
+.now-text{background:var(--teal-dark);color:#fff;border-radius:16px;padding:28px}
+@media (prefers-color-scheme: dark){ .now-text{background:#0a2e38} }
+.now-text h3{margin:0 0 10px;font-size:18px}
+.now-text p{margin:0;color:#d7e8ea;font-size:14.5px}
+.now-photo{border-radius:16px;overflow:hidden;min-height:220px}
+.now-photo img{width:100%;height:100%;object-fit:cover}
+/* company table */
+.company-wrap{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+@media (max-width:820px){ .company-wrap{grid-template-columns:1fr} }
+table.profile{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14.5px}
+table.profile th,table.profile td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.profile tr:last-child th,table.profile tr:last-child td{border-bottom:none}
+table.profile th{width:32%;background:var(--bg2);font-weight:700;white-space:nowrap}
+table.profile td{color:var(--muted)}
+table.profile td strong{color:var(--ink)}
+.map-card{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.map-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.map-card .pad{padding:18px 20px}
+.map-card h3{margin:0 0 6px;font-size:16px}
+.map-card p{margin:0;color:var(--muted);font-size:14px}
+.map-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:14px}
+/* contact */
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:700px){ .contact-box{grid-template-columns:1fr;padding:24px} }
+.contact-box h3{margin:0 0 8px;font-size:17px}
+.contact-box p{margin:0;color:var(--muted);font-size:14.5px}
+.mail-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.mail-addr{font-size:17px;font-weight:700;word-break:break-all}
+.copy-btn{background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:10px;min-height:44px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.copy-btn:active{transform:scale(.98)}
+footer{border-top:1px solid var(--line);background:var(--bg2);padding:34px 0 44px}
+.footer-in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-start}
+footer p{margin:0;color:var(--muted);font-size:13px}
+footer .fbrand{font-weight:700;color:var(--ink);font-size:15px;margin-bottom:6px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 20px);background:var(--teal-dark);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="クサダライフ株式会社 トップへ">
+      <span class="brand-mark">KL</span>
+      <span class="brand-name"><strong>クサダライフ株式会社</strong><span>Kusada Life Co., Ltd.</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主要メニュー">
+      <a href="#business">事業内容</a>
+      <a href="#products">製品・技術</a>
+      <a href="#expansion">事業展開</a>
+      <a href="#company">会社概要</a>
+      <a class="cta" href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-in">
+      <div class="hero-text">
+        <span class="hero-eyebrow">大阪 ・ 微生物培養と検査</span>
+        <h1>見えない微生物を、<br><em>確かに育て、<br>確かに捉える。</em></h1>
+        <p class="lead">クサダライフ株式会社は、微生物培養および検査関連製品の研究開発・製造・販売を行う企業です。中心は医薬品の品質管理・微生物検査の分野。中でも、薬局方におけるマイコプラズマ検査の直接培養法に対応する培地の改良・開発に取り組んでいます。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">製品・技術を見る</a>
+          <a class="btn btn-ghost" href="#company">会社概要</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero-lab.jpg" alt="培地シャーレを手に微生物のコロニーを確認する研究者" />
+      </div>
+    </div>
+  </div>
+
+  <!-- FACTS -->
+  <div class="facts">
+    <div class="wrap facts-in" style="padding:0 20px">
+      <dl class="fact" style="margin:0"><dt>設立</dt><dd>2026年10月22日</dd></dl>
+      <dl class="fact" style="margin:0"><dt>本店所在地</dt><dd>大阪市北区芝田（梅田）</dd></dl>
+      <dl class="fact" style="margin:0"><dt>主な分野</dt><dd>医薬品の品質管理・微生物検査</dd></dl>
+      <dl class="fact" style="margin:0"><dt>現在の体制</dt><dd>研究開発・製造は中国・上海<br>正式販売に向けて準備中</dd></dl>
+    </div>
+  </div>
+
+  <!-- BUSINESS -->
+  <section id="business">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">BUSINESS — 事業内容</p>
+        <h2>培養と検査を軸に、<br>四つの領域で研究開発を行います</h2>
+        <p>定款に定める事業目的と事業計画に基づく、当社の事業領域です。</p>
+      </div>
+      <div class="biz-list">
+        <article class="biz-row">
+          <div class="biz-num">01</div>
+          <h3>微生物培養・検査関連製品</h3>
+          <p>微生物培養および検査に関連する製品の研究開発、製造、販売を行います。医薬品の品質管理・微生物検査の現場で求められる培地を中心に取り扱います。</p>
+        </article>
+        <article class="biz-row">
+          <div class="biz-num">02</div>
+          <h3>特殊な微生物向け培地</h3>
+          <p>マイコプラズマをはじめ、培養が困難な微生物を対象とする培地の研究開発を行います。食用菌類の培養用培地も研究対象としています。</p>
+        </article>
+        <article class="biz-row">
+          <div class="biz-num">03</div>
+          <h3>機能性食品・一般食品</h3>
+          <p>機能性食品および一般食品の研究開発、製造、販売を事業目的の一つとしています。</p>
+        </article>
+        <article class="biz-row">
+          <div class="biz-num">04</div>
+          <h3>体外診断用医薬品・検査試薬</h3>
+          <p>体外診断用医薬品および検査試薬の研究開発、製造、販売を事業目的の一つとしています。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">PRODUCTS &amp; TECHNOLOGY — 製品・技術</p>
+        <h2>マイコプラズマ検査用培地を中心に</h2>
+        <p>現在は研究開発の段階です。正式販売に向けて、試用サンプルによる評価とフィードバックの収集を進めています。</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-main">
+          <img src="assets/petri.jpg" alt="寒天培地上に生育した微生物コロニーを観察するシャーレのクローズアップ" />
+          <div class="product-body">
+            <span class="tag">開発中 ・ 中心製品</span>
+            <h3>マイコプラズマ検査用培地</h3>
+            <p>医薬品の品質管理において、マイコプラズマ汚染の確認は欠かせない検査の一つです。当社は、欧米および日本の薬局方におけるマイコプラズマ検査の<strong>第1法（直接培養法）</strong>に対応する培地の改良・開発を推進しています。</p>
+            <ul class="spec">
+              <li><b>対応する検査法</b><span>薬局方のマイコプラズマ検査 第1法（直接培養法）</span></li>
+              <li><b>想定される用途</b><span>医薬品の品質管理・微生物検査</span></li>
+              <li><b>現在の段階</b><span>改良・開発を推進中</span></li>
+            </ul>
+            <div class="status-box">
+              <strong>現在の取り組み：</strong>研究開発・製造は中国・上海で行い、北米の一部顧客へ試用サンプルを提供しています。評価とフィードバックを収集し、製品の改良に反映しながら、正式販売に向けて準備を進めています。
+            </div>
+          </div>
+        </article>
+        <div class="side-stack">
+          <article class="side-card with-photo">
+            <img src="assets/culture.jpg" alt="試験管や培地が並ぶ実験台でシャーレを確認する様子" />
+            <div class="pad">
+              <h3>培養が困難な微生物向け培地</h3>
+              <p>通常の条件では育ちにくい微生物を対象に、培養条件と培地組成の検討を行う研究開発を進めています。</p>
+            </div>
+          </article>
+          <article class="side-card">
+            <h3>食用菌類培養用培地</h3>
+            <p>食用菌類の培養に用いる培地についても、研究開発の対象としています。微生物培養で培った知見を、食品分野へ広げる取り組みです。</p>
+          </article>
+          <article class="side-card">
+            <h3>検査試薬・関連製品</h3>
+            <p>体外診断用医薬品・検査試薬を含む、微生物検査に関連する製品の研究開発、製造、販売を事業の柱の一つとして位置づけています。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANSION -->
+  <section id="expansion">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">EXPANSION — 事業展開</p>
+        <h2>大阪を拠点に、欧米市場へ</h2>
+        <p>日本（大阪）を、欧米市場——特に北米——への展開を進める国際貿易・事業運営の拠点と位置づけています。以下はいずれも計画・予定です。</p>
+      </div>
+      <div class="timeline">
+        <article class="phase">
+          <div class="when">2027 — 2028</div>
+          <p class="phase-label">第1段階 ・ 計画</p>
+          <h3>海外市場の開拓</h3>
+          <ul>
+            <li>欧米市場（特に北米）の開拓</li>
+            <li>展示会・専門会議への参加</li>
+            <li>顧客対応とマーケティングの推進</li>
+          </ul>
+        </article>
+        <article class="phase">
+          <div class="when">2028 — 2030</div>
+          <p class="phase-label">第2段階 ・ 計画</p>
+          <h3>日本国内の体制づくり</h3>
+          <ul>
+            <li>日本国内での製造体制の構築を段階的に進める</li>
+            <li>品質検査体制の構築を段階的に進める</li>
+          </ul>
+        </article>
+      </div>
+      <div class="now-box">
+        <div class="now-text">
+          <h3>現在の体制</h3>
+          <p>研究開発・製造は中国・上海で行っています。大阪の本店は、海外顧客との取引や事業運営の窓口として機能します。今後は上記の計画に沿って、日本国内の体制づくりも段階的に進める予定です。</p>
+        </div>
+        <div class="now-photo">
+          <img src="assets/osaka.jpg" alt="大阪・梅田の街並みと梅田スカイビル" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANY -->
+  <section id="company" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">COMPANY — 会社概要</p>
+        <h2>会社概要</h2>
+      </div>
+      <div class="company-wrap">
+        <table class="profile">
+          <tr><th>社名</th><td><strong>クサダライフ株式会社</strong><br>Kusada Life Co., Ltd.（ブランド：KUSADA）</td></tr>
+          <tr><th>設立</th><td>2026年10月22日</td></tr>
+          <tr><th>資本金</th><td>100万円</td></tr>
+          <tr><th>代表取締役</th><td><strong>田村 優一</strong> ／ <strong>陳 秋傑</strong></td></tr>
+          <tr><th>本店所在地</th><td>〒530-0012<br>大阪府大阪市北区芝田二丁目8-11 共栄ビル3階</td></tr>
+          <tr><th>事業内容</th><td>微生物培養および検査関連製品の研究開発、製造、販売／機能性食品・一般食品の研究開発、製造、販売／体外診断用医薬品・検査試薬の研究開発、製造、販売 ほか</td></tr>
+          <tr><th>メール</th><td><a href="mailto:kusadalife@gmail.com">kusadalife@gmail.com</a></td></tr>
+        </table>
+        <aside class="map-card">
+          <img src="assets/osaka.jpg" alt="大阪・梅田エリアの街並み" />
+          <div class="pad">
+            <h3>大阪・梅田に拠点を置きます</h3>
+            <p>本店は大阪市北区芝田——梅田エリアにあります。国際貿易・事業運営の拠点として、この地から欧米市場への展開を進めます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E8%8A%9D%E7%94%B0%E4%BA%8C%E4%B8%81%E7%9B%AE8-11" target="_blank" rel="noopener">地図で場所を確認する →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">CONTACT — お問い合わせ</p>
+        <h2>お問い合わせ</h2>
+        <p>製品・事業に関するお問い合わせは、メールにてご連絡ください。</p>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h3>メール</h3>
+          <div class="mail-row">
+            <span class="mail-addr">kusadalife@gmail.com</span>
+          </div>
+          <div class="mail-row">
+            <a class="btn" style="background:var(--teal-dark);color:#fff" href="mailto:kusadalife@gmail.com">メールを送る</a>
+            <button class="copy-btn" id="copyBtn" type="button">メールアドレスをコピー</button>
+          </div>
+          <p style="margin-top:14px">試用サンプルの評価にご協力いただいているお客様からのフィードバックも、こちらで受け付けています。</p>
+        </div>
+        <div>
+          <h3>所在地</h3>
+          <p>クサダライフ株式会社<br>〒530-0012<br>大阪府大阪市北区芝田二丁目8-11 共栄ビル3階</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <div>
+      <p class="fbrand">クサダライフ株式会社 — Kusada Life Co., Ltd.</p>
+      <p>〒530-0012 大阪府大阪市北区芝田二丁目8-11 共栄ビル3階<br>微生物培養および検査関連製品の研究開発・製造・販売</p>
+    </div>
+    <p>© 2026 クサダライフ株式会社</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status">メールアドレスをコピーしました</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  if(btn&&nav){
+    btn.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }});
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  var toast=document.getElementById('toast');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var email='kusadalife@gmail.com';
+      function show(){ toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},2200); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(show).catch(show);
+      }else{
+        var ta=document.createElement('textarea'); ta.value=email; document.body.appendChild(ta); ta.select();
+        try{document.execCommand('copy')}catch(e){}
+        document.body.removeChild(ta); show();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
